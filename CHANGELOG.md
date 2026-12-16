@@ -1,5 +1,6 @@
 ## 0.6.0 (unreleased)
 
+- Improved performance of `SparseVector` for floating-point NumPy arrays
 - Improved validation for `SparseVector`
 - Improved validation for `from_text` methods
 - Fixed memory leak with `register_vector` and `register_vector_async` for Psycopg 3
